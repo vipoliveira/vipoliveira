@@ -30,7 +30,7 @@
 </p>
 
 <p align="center">
- <a href="https://github.com/vipoliveira" target="blank">
+ <a href="vipoliveira.xyz" target="blank">
   <img src="https://img.shields.io/badge/Website-DC143C?style=for-the-badge&logo=medium&logoColor=white" alt="vipoliveira" />
  </a>
  <a href="https://linkedin.com/in/vipoliveira" target="_blank">
