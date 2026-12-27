@@ -10,7 +10,7 @@ Senior Data & AI Engineer with 10+ years building production data platforms, dis
 
 PayPal · Ebury · XP Inc · Scientificloud · Engineering do Brasil · AkzoNobel
 
-Credit and regulatory data platforms delivering to 7+ external entities, Cloud Composer and dbt platforms with 50+ DAGs, Azure data mesh and streaming across 2,000+ Databricks tables, an Amundsen data governance catalog, and applied LLM, RAG, and MCP systems.
+Credit and regulatory data platforms serving external partners across multiple countries, Cloud Composer and dbt platforms with 50+ DAGs, Azure data mesh and streaming across 2,000+ Databricks tables, an Amundsen data governance catalog, and applied LLM, RAG, and MCP systems.
 
 ### Credentials & Stack
 
